@@ -38,3 +38,23 @@ Space: Stop the timing marker inside the highlighted zone
 - Choose your passing trajectory before throwing.
 - Time your jukes, spins and hurdles to avoid defenders.
 - Use Watch Game mode to spectate CPU vs. CPU gameplay.
+
+
+GRIDIRON GM 27 Credits
+
+Creator & Game Designer: XxzinxX 
+Programming & Development: XxzinxX*
+Original Soundtrack: "Uppercut" Composed by Caleb Hicks  
+Graphics & Animations: XxzinxX*
+Turbowarp import: XxzinxX* 
+Player Ratings & Rosters: Based on professional football players and statistics  
+Highlight Animations: Inspired by real NFL highlights  
+Sound Effects: Stadium crowd and football audio recordings  
+
+Disclaimer: Gridiron GM 27 is an unofficial, fan-made football simulation game. All NFL team logos, names, and trademarks belong to their respective owners. This project is not affiliated with or endorsed by the NFL, NFLPA, or EA Sports.
+
+Thanks for playing!
+
+
+
+*This project was made with the HELP of ChatGPT. ChatGPT HELPED on the following things: Debugging, animation smoothing, and Turbowarp importing. If you have any questions feel free to contact me.
