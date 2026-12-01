@@ -1,0 +1,119 @@
+[
+  {
+    "part": 1,
+    "original": "Part 1 INTRO.wav",
+    "sha256": "090097a67e302e706972fe44d019a3237ce367746a4aeebe674aa9295b56ad11",
+    "bytes": 4192984,
+    "duration": 10.919083333333333,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 2,
+    "original": "PART 2 MELODY 1.wav",
+    "sha256": "43325b008e0da35dfca0c4f36821dfee9a1b7a096ca2a41b6d46701d4a4d8060",
+    "bytes": 4192984,
+    "duration": 10.919083333333333,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 3,
+    "original": "PART 3 TRANSITION.wav",
+    "sha256": "312bb6af56bb73f265e099601898e4bbfa4164a97b8d3c00364947d5aefafa6b",
+    "bytes": 5240256,
+    "duration": 13.646354166666667,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 4,
+    "original": "PART 4 MELODY 2.wav",
+    "sha256": "3453ef13f23a5849c009d41ca8d0a939e683bf1d216850a4e7aaee2fa863f04b",
+    "bytes": 8382072,
+    "duration": 21.828166666666668,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 5,
+    "original": "PART 5 MELODY 1.wav",
+    "sha256": "6e812b83d000498f37958b17d9bb1b3a95139bcaef648b95a8705ff57f76392f",
+    "bytes": 4192984,
+    "duration": 10.919083333333333,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 6,
+    "original": "PART 6 TRANSITION.wav",
+    "sha256": "aac10e8abe1c4c434982f4f0da597ac25f96b1dce64bde2c3101b7c5381da56c",
+    "bytes": 5240256,
+    "duration": 13.646354166666667,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 7,
+    "original": "PART 7 MELODY 3.wav",
+    "sha256": "b1b5df6538868352daa7edb55b89bf7ea1c473622677d5dac5007e7b39910c55",
+    "bytes": 8382072,
+    "duration": 21.828166666666668,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 8,
+    "original": "PART 8 MELODY 4.wav",
+    "sha256": "63a304e1060a273b4d198a466edf5f38c2f4a7231d45eac07b531aa8d76c1e09",
+    "bytes": 8382072,
+    "duration": 21.828166666666668,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 9,
+    "original": "PART 9 MELODY 1.wav",
+    "sha256": "307ee91733e34c52db12d0fe74631443e374d6e4a1d19ab3e2988af5b16bd801",
+    "bytes": 4192984,
+    "duration": 10.919083333333333,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 10,
+    "original": "PART 10 TRANSITION.wav",
+    "sha256": "3d6920fa50afe6be5ae2231c8ea439634ed8c2f17c8bf82b1e59cf3cef2bd6eb",
+    "bytes": 5240256,
+    "duration": 13.646354166666667,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 11,
+    "original": "PART 11 MELODY 2.wav",
+    "sha256": "edd6393b4968183bde7d0b876f9d743fb48092a234fd4a57df4a0dc079fcdfec",
+    "bytes": 8382072,
+    "duration": 21.828166666666668,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 12,
+    "original": "PART 12 MELODY 1.wav",
+    "sha256": "d578214a07f5adc69267901d9b75f33b2f9cb72628c07378b8ce61d6aa2fc013",
+    "bytes": 8382072,
+    "duration": 21.828166666666668,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  {
+    "part": 13,
+    "original": "PART 13 ENDING.wav",
+    "sha256": "ee3c88345b5d3e7fac83cd61f3628fae476d9da6e2f2c8e46cf3912b7b5953b9",
+    "bytes": 6542256,
+    "duration": 17.036979166666665,
+    "sample_rate": 48000,
+    "channels": 2
+  }
+]
