@@ -57,4 +57,4 @@ Thanks for playing!
 
 
 
-*This project was made with the HELP of ChatGPT. ChatGPT HELPED on the following things: Debugging, animation smoothing, and Turbowarp importing. If you have any questions feel free to contact me.
+*This project was made with the HELP of ChatGPT. ChatGPT HELPED on the following things: Debugging, animation smoothing, simulation randomizer adjusting, and Turbowarp importing. If you have any questions feel free to contact me.
