@@ -42,11 +42,11 @@ Space: Stop the timing marker inside the highlighted zone
 
 GRIDIRON GM 27 Credits
 
-Creator & Game Designer: XxzinxX 
-Programming & Development: XxzinxX*
+Creator & Game Designer: Caleb 
+Programming & Development: Caleb*
 Original Soundtrack: "Uppercut" Composed by Caleb Hicks  
-Graphics & Animations: XxzinxX*
-Turbowarp import: XxzinxX* 
+Graphics & Animations: Caleb*
+Turbowarp import: Caleb* 
 Player Ratings & Rosters: Based on professional football players and statistics  
 Highlight Animations: Inspired by real NFL highlights  
 Sound Effects: Stadium crowd and football audio recordings  
