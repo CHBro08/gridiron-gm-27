@@ -42,14 +42,7 @@ Space: Stop the timing marker inside the highlighted zone
 
 GRIDIRON GM 27 Credits
 
-Creator & Game Designer: Caleb 
-Programming & Development: Caleb*
 Original Soundtrack: "Uppercut" Composed by Caleb Hicks  
-Graphics & Animations: Caleb*
-Turbowarp import: Caleb* 
-Player Ratings & Rosters: Based on professional football players and statistics  
-Highlight Animations: Inspired by real NFL highlights  
-Sound Effects: Stadium crowd and football audio recordings  
 
 Disclaimer: Gridiron GM 27 is an unofficial, fan-made football simulation game. All NFL team logos, names, and trademarks belong to their respective owners. This project is not affiliated with or endorsed by the NFL, NFLPA, or EA Sports.
 
